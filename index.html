@@ -4,10 +4,58 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Typing Game</title>
+    <title>Typing Game: Type to Survive an Alien Attack</title>
+    <meta name="description" content="A free typing game in your browser. Alien ships fire letters at you: type each one before it lands. Starts on the home row and gets faster every wave." />
+    <link rel="canonical" href="https://typing-game.gallop.software/" />
+
+    <!-- Open Graph (Facebook, LinkedIn, iMessage, etc.) -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://typing-game.gallop.software/" />
+    <meta property="og:title" content="Typing Game: Type to Survive an Alien Attack" />
+    <meta property="og:description" content="A free typing game in your browser. Alien ships fire letters at you: type each one before it lands. Starts on the home row and gets faster every wave." />
+    <meta property="og:image" content="https://typing-game.gallop.software/screenshot.jpg" />
+    <meta property="og:image:width" content="4000" />
+    <meta property="og:image:height" content="2000" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Typing Game: Type to Survive an Alien Attack" />
+    <meta name="twitter:description" content="A free typing game in your browser. Alien ships fire letters at you: type each one before it lands. Starts on the home row and gets faster every wave." />
+    <meta name="twitter:image" content="https://typing-game.gallop.software/screenshot.jpg" />
+
+    <!-- What this is, for search engines and AI assistants -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        "name": "Typing Game",
+        "description": "A free typing game in your browser. Alien ships fire letters at you: type each one before it lands. Starts on the home row and gets faster every wave.",
+        "url": "https://typing-game.gallop.software/",
+        "image": "https://typing-game.gallop.software/screenshot.jpg",
+        "applicationCategory": "Game",
+        "genre": [
+          "Typing",
+          "Arcade"
+        ],
+        "operatingSystem": "Web Browser",
+        "gamePlatform": "Web Browser",
+        "playMode": "SinglePlayer",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- React replaces this when the game loads. Until then, and for crawlers that never run
+         JavaScript, it says what the page is. -->
+    <div id="root">
+      <h1>Typing Game</h1>
+      <p>Alien ships fire letters at you. Type the matching key to destroy each one before it lands.</p>
+      <p>It starts on the home row, adds the other letters and then capitals, and gets faster every wave.</p>
+    </div>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

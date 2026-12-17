@@ -24,7 +24,7 @@
 
 .title-line {
   display: block;
-  font-size: 2.5rem;
+  font-size: clamp(1.1rem, 5vw, 2.5rem);
   font-weight: 900;
   letter-spacing: 0.15em;
   text-shadow: 0 0 20px #00aaff, 0 0 40px #0066ff, 0 0 80px #0033aa;
@@ -33,7 +33,7 @@
 
 .subtitle-line {
   display: block;
-  font-size: 3.5rem;
+  font-size: clamp(1.25rem, 6vw, 3.5rem);
   font-weight: 900;
   letter-spacing: 0.2em;
   text-shadow: 0 0 20px #ff4400, 0 0 40px #ff2200, 0 0 80px #aa0000;
@@ -106,7 +106,7 @@
 }
 
 .gameover-title {
-  font-size: 4rem;
+  font-size: clamp(2rem, 9vw, 4rem);
   font-weight: 900;
   letter-spacing: 0.2em;
   text-shadow: 0 0 30px #ff0000, 0 0 60px #ff0000;
@@ -248,4 +248,11 @@
   height: 1px;
   top: 50%;
   left: 0;
+}
+
+/* On a phone the score goes under the shields, not over them */
+@media (max-width: 600px) {
+  .hud-top-right {
+    top: 5.5rem;
+  }
 }
